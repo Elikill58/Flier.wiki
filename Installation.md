@@ -1,4 +1,3 @@
-# Installation
 
 Flier requires Spigot 1.9 or later. Earlier versions won't be supported because they lack Elytras. No other plugins are required to run it, although there are some optionals integrations.
 
